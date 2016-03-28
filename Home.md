@@ -14,13 +14,10 @@
 Рис.1 - схема прецедентов
 
 <details> 
-  <summary>Код на PlantUML </summary>
-```javascript
+  <summary>Код на PlantUML </summary> ```javascript
 var s = "JavaScript syntax highlighting";
 alert(s);
-```
-'''
-</details>
+```</details>
 
 <details> 
   <summary>Q1: Whate is the best Language in the World? </summary>
