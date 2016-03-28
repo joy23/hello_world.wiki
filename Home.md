@@ -13,22 +13,8 @@
 
 Рис.1 - схема прецедентов
 
-<details> 
-  <summary>Код на PlantUML </summary> > ```javascript
- var s = "JavaScript syntax highlighting";
- alert(s);
-```
-</details>
 
-<details> 
-  <summary>Q1: Whate is the best Language in the World? </summary>
-   A1: JavaScript <Enter> A@:
-</details>
 
-> This is a block quote,
-> using current syntax
+!>[Click/tap to show spoilers](This is the Spoiler)
 
-..but, the following is a spoiler!
 
-! This is a spoiler,
-! using a new syntax
