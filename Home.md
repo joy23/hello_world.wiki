@@ -14,13 +14,21 @@
 Рис.1 - схема прецедентов
 
 <details> 
-  <summary>Код на PlantUML </summary> ```javascript
-var s = "JavaScript syntax highlighting";
-alert(s);
-```</details>
+  <summary>Код на PlantUML </summary> > ```javascript
+ var s = "JavaScript syntax highlighting";
+ alert(s);
+```
+</details>
 
 <details> 
   <summary>Q1: Whate is the best Language in the World? </summary>
    A1: JavaScript <Enter> A@:
 </details>
-Первая строка,\\и вторая строка.
+
+> This is a block quote,
+> using current syntax
+
+..but, the following is a spoiler!
+
+! This is a spoiler,
+! using a new syntax
