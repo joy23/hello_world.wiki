@@ -16,7 +16,7 @@
 <details> 
   <summary>Код на PlantUML </summary>
   @startuml
-left to right direction
+''' left to right direction
 skinparam packageStyle rect
 actor user
 rectangle прецеденты {
@@ -32,5 +32,5 @@ user -> Получить_ключ
 user -> Расшифровать_файл
 user -> Открыть_файл
 @enduml
-
+'''
 </details>
