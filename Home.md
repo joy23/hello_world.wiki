@@ -15,3 +15,4 @@
 **Заголовок спойлера**  
 Сейчас Вы видите текст, который открывается или закрывается при нажатии на заголовок спойлера 
 ]]
+{{Spoiler| title=Спойлер| text=Текст под спойлером| bckg1=black| bckg2=white| color1=white| color2=blue| bord1=1px #CCFF00 solid| bord2=1px black solid| width=300px}} 
