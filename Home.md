@@ -13,9 +13,7 @@
 
 Рис.1 - схема прецедентов
 
-{{Hider|Спойлер
-{|
-|-
-|Текст
-|}
-}}
+<details> 
+  <summary>Q1: What is the best Language in the World? </summary>
+   A1: JavaScript 
+</details>
