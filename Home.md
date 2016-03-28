@@ -16,8 +16,11 @@
 <details> 
   <summary>Код на PlantUML </summary>
   @startuml
-''' left to right direction
+'''PlantUml
+left to right direction
+
 skinparam packageStyle rect
+
 actor user
 rectangle прецеденты {
  usecase Загрузить_файл
