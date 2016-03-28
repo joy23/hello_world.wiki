@@ -22,7 +22,7 @@ left to right direction
 skinparam packageStyle rect
 actor user
 rectangle прецеденты {
- usecase Загрузить_файл
+usecase Загрузить_файл
 usecase Зашифровать_файл
 usecase Получить_ключ
 usecase Расшифровать_файл
