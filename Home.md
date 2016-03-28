@@ -15,24 +15,10 @@
 
 <details> 
   <summary>Код на PlantUML </summary>
-'''
-  @startuml
-left to right direction
-skinparam packageStyle rect
-actor user
-rectangle прецеденты {
- usecase Загрузить_файл
-usecase Зашифровать_файл
-usecase Получить_ключ
-usecase Расшифровать_файл
-usecase Открыть_файл
-}
-user -> Загрузить_файл
-user -> Зашифровать_файл
-user -> Получить_ключ
-user -> Расшифровать_файл
-user -> Открыть_файл
-@enduml
+```javascript
+var s = "JavaScript syntax highlighting";
+alert(s);
+```
 '''
 </details>
 
@@ -40,3 +26,4 @@ user -> Открыть_файл
   <summary>Q1: Whate is the best Language in the World? </summary>
    A1: JavaScript <Enter> A@:
 </details>
+Первая строка,\\и вторая строка.
