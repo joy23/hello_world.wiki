@@ -15,22 +15,40 @@
 
 <details> 
   <summary>Код на PlantUML </summary>
+'''plantUML
    @startuml
+
 left to right direction
+
 skinparam packageStyle rect
+
 actor user
+
 rectangle прецеденты {
+
  usecase Загрузить_файл
+
 usecase Зашифровать_файл
+
 usecase Получить_ключ
+
 usecase Расшифровать_файл
+
 usecase Открыть_файл
+
 }
+
 user -> Загрузить_файл
+
 user -> Зашифровать_файл
+
 user -> Получить_ключ
+
 user -> Расшифровать_файл
+
 user -> Открыть_файл
+
 @enduml
+
 
 </details>
