@@ -10,4 +10,4 @@
 
 
 ![Рис.1 - схема прецедентов](http://cs633130.vk.me/v633130767/2b636/plG2OeslsRo.jpg)
-!(http://static.professionaly.ru/pro4/images/header/logo.png|Профессионалы.ru - сайт для настоящих профи!)
+!Рис.1 - схема прецедентов
