@@ -15,7 +15,6 @@
 
 <details> 
   <summary>Код на PlantUML </summary>
-'''plantUML
    @startuml
 
 left to right direction
